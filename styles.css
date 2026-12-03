@@ -629,3 +629,52 @@ body{
   background:#051f42;
   color:white;
 }
+
+/* ==================================
+   MOBILE RESPONSIVENESS
+================================== */
+
+@media screen and (max-width: 768px){
+
+    .navbar{
+        padding:20px;
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    h1{
+        font-size:3rem !important;
+    }
+
+    .hero-content,
+    .about-content,
+    .contact-left,
+    .contact-right{
+        width:100% !important;
+    }
+
+    .container,
+    .top-content,
+    .paragraphs{
+        flex-direction:column;
+    }
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    img{
+        max-width:100%;
+        height:auto;
+    }
+
+    body{
+        overflow-x:hidden;
+    }
+}
