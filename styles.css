@@ -635,7 +635,9 @@ body{
 ================================== */
 
 @media screen and (max-width: 768px) {
-
+  .hero-content{
+        top: 45%;
+    }
     .navbar{
         padding:20px 15px;
         flex-wrap:wrap;
