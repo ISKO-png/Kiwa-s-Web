@@ -634,47 +634,44 @@ body{
    MOBILE RESPONSIVENESS
 ================================== */
 
-@media screen and (max-width: 768px){
+/* Mobile Phones */
+@media screen and (max-width: 768px) {
 
-    .navbar{
-        padding:20px;
-        flex-direction:column;
-        gap:20px;
+    nav ul {
+        flex-direction: column;
+        text-align: center;
     }
 
-    .nav-links{
-        flex-direction:column;
-        gap:15px;
-        text-align:center;
+    .hero {
+        padding: 20px;
+        text-align: center;
     }
 
-    h1{
-        font-size:3rem !important;
+    .container {
+        width: 95%;
+        margin: auto;
     }
 
-    .hero-content,
-    .about-content,
-    .contact-left,
-    .contact-right{
-        width:100% !important;
+    .services {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
     }
 
-    .container,
-    .top-content,
-    .paragraphs{
-        flex-direction:column;
+    .service-card {
+        width: 100%;
     }
 
-    .services-grid{
-        grid-template-columns:1fr;
+    img {
+        max-width: 100%;
+        height: auto;
     }
 
-    img{
-        max-width:100%;
-        height:auto;
+    h1 {
+        font-size: 2rem;
     }
 
-    body{
-        overflow-x:hidden;
+    p {
+        font-size: 1rem;
     }
 }
